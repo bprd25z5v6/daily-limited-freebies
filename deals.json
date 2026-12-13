@@ -1,106 +1,146 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T13:03:46+08:00",
+  "updatedAt": "2026-12-13T13:52:09+08:00",
   "items": [
     {
       "platform": "appstore",
       "kind": "keep",
       "title": "A Grin Without a Cat",
-      "url": "https://apps.apple.com/app/id6467569872",
+      "url": "https://apps.apple.com/hk/app/a-grin-without-a-cat/id6467569872",
       "subtitle": "Games · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/fe/53/0efe53b5-9bd6-c22c-1cb1-0a1edee204d5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/fe/53/0efe53b5-9bd6-c22c-1cb1-0a1edee204d5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
     },
     {
       "platform": "appstore",
       "kind": "keep",
       "title": "bismark CtrlSlide – MIDI CC",
-      "url": "https://apps.apple.com/app/id1553855327",
+      "url": "https://apps.apple.com/hk/app/bismark-ctrlslide-midi-cc/id1553855327",
       "subtitle": "Music · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/0b/c7/f80bc7b5-d1cf-0d43-7df7-5a5fbf62aee8/CtrlSlide-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/0b/c7/f80bc7b5-d1cf-0d43-7df7-5a5fbf62aee8/CtrlSlide-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
     },
     {
       "platform": "appstore",
       "kind": "keep",
       "title": "bismark DamperPedal - CC#64",
-      "url": "https://apps.apple.com/app/id524122745",
+      "url": "https://apps.apple.com/hk/app/bismark-damperpedal-cc-64/id524122745",
       "subtitle": "Music · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/7c/4c/7c7c4cd6-face-4775-3dd0-d925420a2700/DamperPedal-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/7c/4c/7c7c4cd6-face-4775-3dd0-d925420a2700/DamperPedal-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
     },
     {
       "platform": "appstore",
       "kind": "keep",
       "title": "Chord",
-      "url": "https://apps.apple.com/app/id1500126852",
+      "url": "https://apps.apple.com/hk/app/chord/id1500126852",
       "subtitle": "Education · iPhone, iPad, Mac",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/fa/67/b0fa6706-598a-965b-04c1-b98e42762290/ios-icon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/5c/64/c35c6421-aaa7-eca5-f1c1-09d5c1159eec/ios-icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
     },
     {
       "platform": "appstore",
       "kind": "keep",
       "title": "Deftest: Freelancer’s Ledger",
-      "url": "https://apps.apple.com/app/id6804301896",
+      "url": "https://apps.apple.com/hk/app/deftest-freelancers-ledger/id6804301896",
       "subtitle": "Finance · iPhone, iPad, Mac",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/7a/5a/cc7a5a52-1c93-eac0-95c9-19893f9273d6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/7a/5a/cc7a5a52-1c93-eac0-95c9-19893f9273d6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
     },
     {
       "platform": "appstore",
       "kind": "keep",
       "title": "FileMaster: Offline Scanner",
-      "url": "https://apps.apple.com/app/id6773142187",
+      "url": "https://apps.apple.com/hk/app/filemaster-offline-scanner/id6773142187",
       "subtitle": "Productivity · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/43/47/b5434775-f5c0-637e-3d6c-2b767cdcd836/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/43/47/b5434775-f5c0-637e-3d6c-2b767cdcd836/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
     },
     {
       "platform": "appstore",
       "kind": "keep",
       "title": "HushConvert: Private Files",
-      "url": "https://apps.apple.com/app/id6821751990",
+      "url": "https://apps.apple.com/hk/app/hushconvert-private-files/id6821751990",
       "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/1c/65/ff1c6571-c24a-a9a8-390b-7ab5925ebe9b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/1c/65/ff1c6571-c24a-a9a8-390b-7ab5925ebe9b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
     },
     {
       "platform": "appstore",
       "kind": "keep",
-      "title": "Lensprint: Printer & Scanner",
-      "url": "https://apps.apple.com/app/id6831528563",
+      "title": "Lensprint：印表機與掃描器",
+      "url": "https://apps.apple.com/hk/app/lensprint-%E5%8D%B0%E8%A1%A8%E6%A9%9F%E8%88%87%E6%8E%83%E6%8F%8F%E5%99%A8/id6831528563",
       "subtitle": "Business · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/c4/57/ffc457db-cc97-8e59-d05c-89cb901e5004/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "keep",
-      "title": "LifeNote",
-      "url": "https://apps.apple.com/app/id423209888",
-      "subtitle": "Lifestyle · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/be/f5/75bef5f1-1dc1-e60a-236a-3c680a76c268/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/c4/57/ffc457db-cc97-8e59-d05c-89cb901e5004/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
     },
     {
       "platform": "appstore",
       "kind": "keep",
       "title": "Loquacious",
-      "url": "https://apps.apple.com/app/id6737834708",
+      "url": "https://apps.apple.com/hk/app/loquacious/id6737834708",
       "subtitle": "Education · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/13/d6/b713d642-4880-8a4d-c790-2ec7537a875c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/13/d6/b713d642-4880-8a4d-c790-2ec7537a875c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Nyan Flappy",
+      "url": "https://apps.apple.com/hk/app/nyan-flappy/id863115817",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/90/58/bf9058e5-7bc6-0e5e-463d-4156a9f10282/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Shortcuts in Menu Bar",
+      "url": "https://apps.apple.com/hk/app/shortcuts-in-menu-bar/id1471125513",
+      "subtitle": "Productivity · Mac",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/1c/aa/a31caaad-5001-299f-18b6-07fda09c4e2f/StandardIcon-0-0-85-220-0-0-6-0-2x.png/512x512bb.png",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Wallkit 锁屏壁纸",
+      "url": "https://apps.apple.com/hk/app/wallkit-%E9%94%81%E5%B1%8F%E5%A3%81%E7%BA%B8/id6837245436",
+      "subtitle": "Graphics & Design · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/11/ba/0211bab3-718c-69d3-86a6-9605e6fdd4c7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "小缸",
+      "url": "https://apps.apple.com/hk/app/%E5%B0%8F%E7%BC%B8/id6843314570",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/1f/b3/731fb31b-c5f3-8a64-f058-1107621d8530/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "記錄生活（LifeNote）",
+      "url": "https://apps.apple.com/hk/app/%E8%A8%98%E9%8C%84%E7%94%9F%E6%B4%BB-lifenote/id423209888",
+      "subtitle": "Lifestyle · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/be/f5/75bef5f1-1dc1-e60a-236a-3c680a76c268/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
     },
     {
       "platform": "appstore",
@@ -109,48 +149,8 @@
       "url": "https://apps.apple.com/app/id878123330",
       "subtitle": "Education · iPhone, iPad",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/1b/e7/491be7b4-0a5a-0e56-199c-51a3c0d07cee/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "keep",
-      "title": "Nyan Flappy",
-      "url": "https://apps.apple.com/app/id863115817",
-      "subtitle": "Games · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/90/58/bf9058e5-7bc6-0e5e-463d-4156a9f10282/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "keep",
-      "title": "Pondlet: Focus Timer",
-      "url": "https://apps.apple.com/app/id6843314570",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/1f/b3/731fb31b-c5f3-8a64-f058-1107621d8530/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "keep",
-      "title": "Shortcuts in Menu Bar",
-      "url": "https://apps.apple.com/app/id1471125513",
-      "subtitle": "Productivity · Mac",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/1c/aa/a31caaad-5001-299f-18b6-07fda09c4e2f/StandardIcon-0-0-85-220-0-0-6-0-2x.png/128x128bb.png",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "keep",
-      "title": "Wallkit 锁屏壁纸",
-      "url": "https://apps.apple.com/app/id6837245436",
-      "subtitle": "Graphics & Design · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/11/ba/0211bab3-718c-69d3-86a6-9605e6fdd4c7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "hkStatus": "no",
+      "hkNote": "香港 App Store 未有上架"
     },
     {
       "platform": "steam",
@@ -167,63 +167,223 @@
       "platform": "appstore",
       "kind": "iap",
       "title": "AI Calorie Counter - Calery",
-      "url": "https://apps.apple.com/app/id6789642091",
+      "url": "https://apps.apple.com/hk/app/ai-calorie-counter-calery/id6789642091",
       "subtitle": "Health & Fitness · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/e9/c3/80e9c35b-3af5-d44e-f928-0cbc1c795843/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/11/dc/bc11dced-7372-206f-7685-b1dc0b9cdf73/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "promoCode": "SDFGNBVCX",
       "redeemUrl": "https://apps.apple.com/redeem?id=6789642091&code=SDFGNBVCX",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "BreatheBall-Breathing Exercise",
-      "url": "https://apps.apple.com/app/id6749225261",
-      "subtitle": "Health & Fitness · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/3b/6c/443b6cbf-c55c-aa9a-d345-8fc665769ce1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；用兌換碼解鎖，兌換前確認係免費"
     },
     {
       "platform": "appstore",
       "kind": "iap",
       "title": "ELELearn",
-      "url": "https://apps.apple.com/app/id6745007496",
+      "url": "https://apps.apple.com/hk/app/elelearn/id6745007496",
       "subtitle": "Education · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/79/6b/ee796b72-fb6a-037b-bc43-f7991cc50963/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/79/6b/ee796b72-fb6a-037b-bc43-f7991cc50963/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
     },
     {
       "platform": "appstore",
       "kind": "iap",
       "title": "FlowFocus: Pomodoro Timer",
-      "url": "https://apps.apple.com/app/id6756496172",
+      "url": "https://apps.apple.com/hk/app/flowfocus-pomodoro-timer/id6756496172",
       "subtitle": "Productivity · iPhone, iPad, Mac",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/92/82/309282ac-b682-93ff-77de-5b8054a3e68b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/92/82/309282ac-b682-93ff-77de-5b8054a3e68b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
     },
     {
       "platform": "appstore",
       "kind": "iap",
       "title": "FocusFlow3",
-      "url": "https://apps.apple.com/app/id6834973911",
+      "url": "https://apps.apple.com/hk/app/focusflow3/id6834973911",
       "subtitle": "Productivity · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/7c/2c/337c2c3a-ea9c-e93f-0008-e72179f45b7c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/dc/ea/d1dceaca-e0bd-853c-8a2d-b23071991ca9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
     },
     {
       "platform": "appstore",
       "kind": "iap",
       "title": "Frost: Snowball Fight",
-      "url": "https://apps.apple.com/app/id6825579937",
+      "url": "https://apps.apple.com/hk/app/frost-snowball-fight/id6825579937",
       "subtitle": "Games · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/84/10/7784102b-8c71-3c83-37f3-b54ee4371eab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/84/10/7784102b-8c71-3c83-37f3-b54ee4371eab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Halvi: 底片相機",
+      "url": "https://apps.apple.com/hk/app/halvi-%E5%BA%95%E7%89%87%E7%9B%B8%E6%A9%9F/id6836585219",
+      "subtitle": "Photo & Video · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/e4/96/25e49611-c7e8-426a-7868-d5bec44db11f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Irish - Listening Speaking",
+      "url": "https://apps.apple.com/hk/app/irish-listening-speaking/id6742365728",
+      "subtitle": "Education · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/8a/e7/b18ae7f0-e751-d2d3-7002-9d9e55fbcd8f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Lara's ABC: Letters & Tracing",
+      "url": "https://apps.apple.com/hk/app/laras-abc-letters-tracing/id6836565642",
+      "subtitle": "Education · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/b3/d7/11b3d763-4b80-225c-08cd-ce9bcaccfda1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Lymoox",
+      "url": "https://apps.apple.com/hk/app/lymoox/id6835087375",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/ac/28/38ac2820-db92-4987-bef7-f10372a71957/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Mad Guess The Gibberish Gab:MG",
+      "url": "https://apps.apple.com/hk/app/mad-guess-the-gibberish-gab-mg/id6757463445",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/73/8e/e1738efa-b286-8a70-4921-a4dee6458e4e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Message Encryption - Sealbox",
+      "url": "https://apps.apple.com/hk/app/message-encryption-sealbox/id6837659348",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/39/e4/e039e4d1-9619-6a16-b114-41307caa198e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "OBD2 Scanner for Car - Torqa",
+      "url": "https://apps.apple.com/hk/app/obd2-scanner-for-car-torqa/id6841306437",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/78/2c/c1782c59-fbc7-ee6e-8471-b3c976ded51a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Orbloox",
+      "url": "https://apps.apple.com/hk/app/orbloox/id6824472726",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/d5/e1/add5e176-763a-d107-c27c-5b6b608e171f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Receipt Scanner & Keeper: RCPT",
+      "url": "https://apps.apple.com/hk/app/receipt-scanner-keeper-rcpt/id6756287805",
+      "subtitle": "Business · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/1b/1b/6f1b1bcc-dec7-ed5d-fa16-fe23a76d9147/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Scribble Zoo",
+      "url": "https://apps.apple.com/hk/app/scribble-zoo/id6816299430",
+      "subtitle": "Education · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/55/65/b5556532-632b-5d50-4521-f8d04731897a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Signature Scanner - SignaScan",
+      "url": "https://apps.apple.com/hk/app/signature-scanner-signascan/id6762957173",
+      "subtitle": "Productivity · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/69/cb/0469cb47-1f7a-39da-982c-cb5b813cafd4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Travel Animator 3D Video-TripQ",
+      "url": "https://apps.apple.com/hk/app/travel-animator-3d-video-tripq/id6756514305",
+      "subtitle": "Photo & Video · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/f8/58/d4f85870-08c7-ba43-e793-0267c53ee99b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Tuck: 影片壓縮",
+      "url": "https://apps.apple.com/hk/app/tuck-%E5%BD%B1%E7%89%87%E5%A3%93%E7%B8%AE/id6841309891",
+      "subtitle": "Photo & Video · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/f1/e0/d9f1e03b-9cd3-14bf-f20b-226de6b10039/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Wallety: Budget Planner",
+      "url": "https://apps.apple.com/hk/app/wallety-budget-planner/id6756968738",
+      "subtitle": "Finance · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/7b/75/c67b75c0-cf5a-8037-9a7a-01629672b627/ios-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "呼吸球 - 一呼一吸 掌控平静",
+      "url": "https://apps.apple.com/hk/app/%E5%91%BC%E5%90%B8%E7%90%83-%E4%B8%80%E5%91%BC%E4%B8%80%E5%90%B8-%E6%8E%8C%E6%8E%A7%E5%B9%B3%E9%9D%99/id6749225261",
+      "subtitle": "Health & Fitness · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/3b/6c/443b6cbf-c55c-aa9a-d345-8fc665769ce1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "时空信使 - 写给未来的自己",
+      "url": "https://apps.apple.com/hk/app/%E6%97%B6%E7%A9%BA%E4%BF%A1%E4%BD%BF-%E5%86%99%E7%BB%99%E6%9C%AA%E6%9D%A5%E7%9A%84%E8%87%AA%E5%B7%B1/id6754696051",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/39/a9/8d39a910-5ddf-a7e3-84b8-11f03c39688b/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "汽車機車保養紀錄・油耗記帳 - PitVault",
+      "url": "https://apps.apple.com/hk/app/%E6%B1%BD%E8%BB%8A%E6%A9%9F%E8%BB%8A%E4%BF%9D%E9%A4%8A%E7%B4%80%E9%8C%84-%E6%B2%B9%E8%80%97%E8%A8%98%E5%B8%B3-pitvault/id6843837776",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/4d/a6/974da6c9-2b46-98b1-17c5-a631198e1903/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
     },
     {
       "platform": "appstore",
@@ -232,168 +392,8 @@
       "url": "https://apps.apple.com/app/id6842997773",
       "subtitle": "Games · iPhone, iPad",
       "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/c8/c1/a4c8c1a3-30cc-2c79-c624-68f98d0a4106/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Halvi: 35mm Vintage Film Cam",
-      "url": "https://apps.apple.com/app/id6836585219",
-      "subtitle": "Photo & Video · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/e4/96/25e49611-c7e8-426a-7868-d5bec44db11f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Irish - Listening Speaking",
-      "url": "https://apps.apple.com/app/id6742365728",
-      "subtitle": "Education · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/8a/e7/b18ae7f0-e751-d2d3-7002-9d9e55fbcd8f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Lara's ABC: Letters & Tracing",
-      "url": "https://apps.apple.com/app/id6836565642",
-      "subtitle": "Education · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/b3/d7/11b3d763-4b80-225c-08cd-ce9bcaccfda1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Lymoox",
-      "url": "https://apps.apple.com/app/id6835087375",
-      "subtitle": "Games · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/ac/28/38ac2820-db92-4987-bef7-f10372a71957/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Mad Guess The Gibberish Gab:MG",
-      "url": "https://apps.apple.com/app/id6757463445",
-      "subtitle": "Games · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/73/8e/e1738efa-b286-8a70-4921-a4dee6458e4e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Message Encryption - Sealbox",
-      "url": "https://apps.apple.com/app/id6837659348",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/39/e4/e039e4d1-9619-6a16-b114-41307caa198e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "OBD2 Scanner for Car - Torqa",
-      "url": "https://apps.apple.com/app/id6841306437",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/78/2c/c1782c59-fbc7-ee6e-8471-b3c976ded51a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Orbloox",
-      "url": "https://apps.apple.com/app/id6824472726",
-      "subtitle": "Games · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/d5/e1/add5e176-763a-d107-c27c-5b6b608e171f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "PitVault: Car Maintenance Log",
-      "url": "https://apps.apple.com/app/id6843837776",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/4d/a6/974da6c9-2b46-98b1-17c5-a631198e1903/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Receipt Scanner & Keeper: RCPT",
-      "url": "https://apps.apple.com/app/id6756287805",
-      "subtitle": "Business · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/1b/1b/6f1b1bcc-dec7-ed5d-fa16-fe23a76d9147/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Scribble Zoo",
-      "url": "https://apps.apple.com/app/id6816299430",
-      "subtitle": "Education · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/55/65/b5556532-632b-5d50-4521-f8d04731897a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Signature Scanner - SignaScan",
-      "url": "https://apps.apple.com/app/id6762957173",
-      "subtitle": "Productivity · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/69/cb/0469cb47-1f7a-39da-982c-cb5b813cafd4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Travel Animator 3D Video-TripQ",
-      "url": "https://apps.apple.com/app/id6756514305",
-      "subtitle": "Photo & Video · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/f8/58/d4f85870-08c7-ba43-e793-0267c53ee99b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Tuck: Video Compressor",
-      "url": "https://apps.apple.com/app/id6841309891",
-      "subtitle": "Photo & Video · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/f1/e0/d9f1e03b-9cd3-14bf-f20b-226de6b10039/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Wallety: Budget Planner",
-      "url": "https://apps.apple.com/app/id6756968738",
-      "subtitle": "Finance · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/7b/75/c67b75c0-cf5a-8037-9a7a-01629672b627/ios-0-0-1x_U007epad-0-1-sRGB-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "时空信使 - 写给未来的自己",
-      "url": "https://apps.apple.com/app/id6754696051",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/39/a9/8d39a910-5ddf-a7e3-84b8-11f03c39688b/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/128x128bb.jpg",
-      "hkStatus": "unknown",
-      "hkNote": "香港地區查唔到，要自己開 App Store 確認"
+      "hkStatus": "no",
+      "hkNote": "香港 App Store 未有上架"
     }
   ]
 }
