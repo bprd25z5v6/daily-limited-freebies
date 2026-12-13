@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>每日限時免費</title>
+<meta name="description" content="每日 App Store 同 Steam 限時免費清單：永久領取、免費試玩、內購限免分開列，標明香港拎唔拎到。">
+<meta name="theme-color" content="#f97316">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="每日限時免費">
+<style>
+  :root{
+    --bg:#fff7ed; --card:#ffffff; --text:#1c1917; --muted:#78716c;
+    --accent:#f97316; --accent-dark:#c2410c; --border:#fed7aa;
+    --green:#15803d; --green-bg:#dcfce7; --red:#b91c1c; --red-bg:#fee2e2;
+    --amber:#b45309; --amber-bg:#fef3c7; --warn-bg:#fffbeb; --warn-border:#f59e0b;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1c1917; --card:#292524; --text:#f5f5f4; --muted:#a8a29e;
+      --border:#44403c; --green-bg:#14532d; --red-bg:#7f1d1d;
+      --amber-bg:#78350f; --warn-bg:#451a03;
+    }
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang HK","PingFang TC",
+      "Microsoft JhengHei","Noto Sans TC",sans-serif;
+    padding-bottom:84px;
+  }
+  header{
+    background:linear-gradient(135deg,#f97316,#ea580c); color:#fff;
+    padding:calc(18px + env(safe-area-inset-top)) 16px 16px;
+  }
+  header h1{margin:0; font-size:26px; letter-spacing:.5px}
+  header .date{margin-top:4px; font-size:14px; opacity:.92}
+  .counts{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px}
+  .counts span{
+    background:rgba(255,255,255,.22); border:1px solid rgba(255,255,255,.35);
+    padding:4px 10px; border-radius:999px; font-size:13px; font-weight:600;
+  }
+  main{max-width:760px; margin:0 auto; padding:14px 14px 8px}
+  .toolbar{display:flex; flex-direction:column; gap:10px; margin-bottom:14px}
+  .search{
+    width:100%; padding:12px 14px; font-size:16px; border-radius:12px;
+    border:1px solid var(--border); background:var(--card); color:var(--text);
+  }
+  .platforms{display:flex; gap:8px}
+  .platforms button{
+    flex:1; padding:9px 0; font-size:14px; font-weight:600; cursor:pointer;
+    border-radius:999px; border:1px solid var(--border);
+    background:var(--card); color:var(--muted);
+  }
+  .platforms button.active{background:var(--accent); border-color:var(--accent); color:#fff}
+  section h2{font-size:19px; margin:22px 2px 4px}
+  section .section-note{color:var(--muted); font-size:13px; margin:0 2px 10px}
+  .iap-banner{
+    background:var(--warn-bg); border:2px solid var(--warn-border);
+    border-radius:12px; padding:12px 14px; font-size:15px; font-weight:700;
+    line-height:1.55; margin-bottom:12px;
+  }
+  .card{
+    display:flex; gap:12px; background:var(--card); border:1px solid var(--border);
+    border-radius:16px; padding:12px; margin-bottom:10px;
+  }
+  .card.claimed{opacity:.55}
+  .card img.icon{
+    width:64px; height:64px; border-radius:14px; object-fit:cover; flex:none;
+    background:var(--bg);
+  }
+  .card img.wide{width:112px; height:64px; border-radius:10px}
+  .card .body{flex:1; min-width:0}
+  .card h3{margin:0 0 2px; font-size:16px; line-height:1.35; word-break:break-word}
+  .subtitle{color:var(--muted); font-size:13px; margin:0 0 6px}
+  .meta{font-size:13px; margin:2px 0; color:var(--muted)}
+  .meta b{color:var(--text)}
+  .badges{display:flex; gap:6px; flex-wrap:wrap; margin:6px 0}
+  .badge{font-size:12px; font-weight:700; padding:3px 9px; border-radius:999px}
+  .badge.hk-yes{background:var(--green-bg); color:var(--green)}
+  .badge.hk-no{background:var(--red-bg); color:var(--red)}
+  .badge.hk-unknown{background:var(--amber-bg); color:var(--amber)}
+  .badge.platform{background:var(--bg); color:var(--muted); border:1px solid var(--border)}
+  .hk-note{font-size:13px; margin:2px 0 0}
+  .iap-warning{
+    background:var(--warn-bg); border:1.5px solid var(--warn-border);
+    border-radius:10px; padding:9px 11px; font-size:13.5px; font-weight:700;
+    line-height:1.55; margin:8px 0;
+  }
+  .actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px}
+  .actions a, .actions button{
+    font-size:14px; font-weight:700; padding:9px 14px; border-radius:999px;
+    text-decoration:none; cursor:pointer; border:1px solid var(--accent);
+  }
+  .btn-store{background:var(--accent); color:#fff}
+  .btn-claim{background:transparent; color:var(--accent-dark)}
+  .card.claimed .btn-claim{background:var(--green-bg); border-color:var(--green); color:var(--green)}
+  .btn-code{background:transparent; color:var(--text); border-color:var(--border);
+    font-family:ui-monospace,Menlo,monospace; letter-spacing:1px}
+  .empty,.loading,.error{
+    text-align:center; color:var(--muted); padding:36px 16px; font-size:15px; line-height:1.7;
+  }
+  .howto{
+    background:var(--card); border:1px solid var(--border); border-radius:16px;
+    padding:16px; margin:26px 0 10px; font-size:14.5px; line-height:1.75;
+  }
+  .howto h2{margin:0 0 8px; font-size:17px}
+  .howto h3{margin:14px 0 4px; font-size:15px}
+  .howto ol{margin:4px 0; padding-left:22px}
+  footer{color:var(--muted); font-size:12.5px; text-align:center; padding:14px; line-height:1.7}
+  nav.tabs{
+    position:fixed; left:0; right:0; bottom:0; z-index:10;
+    display:flex; background:var(--card); border-top:1px solid var(--border);
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  nav.tabs button{
+    flex:1; background:none; border:none; cursor:pointer; padding:10px 2px 9px;
+    font-size:13.5px; font-weight:600; color:var(--muted);
+  }
+  nav.tabs button .n{display:block; font-size:11px; font-weight:500; margin-top:1px}
+  nav.tabs button.active{color:var(--accent-dark)}
+  nav.tabs button.active .n{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <h1>🎁 每日限時免費</h1>
+  <div class="date" id="dateLine">載入緊今日清單…</div>
+  <div class="counts" id="counts"></div>
+</header>
+
+<main>
+  <div class="toolbar">
+    <input class="search" id="search" type="search" placeholder="🔍 搜尋 app / 遊戲名">
+    <div class="platforms" id="platforms">
+      <button type="button" data-platform="all" class="active">全部平台</button>
+      <button type="button" data-platform="appstore">App Store</button>
+      <button type="button" data-platform="steam">Steam</button>
+    </div>
+  </div>
+  <div id="list"><div class="loading">載入緊…</div></div>
+
+  <div class="howto">
+    <h2>📱 加入主畫面，當 app 咁用</h2>
+    <h3>iPhone / iPad（Safari）</h3>
+    <ol>
+      <li>用 Safari 開呢一頁</li>
+      <li>撳下面嘅「分享」掣（方框加向上箭嘴）</li>
+      <li>揀「加入主畫面」，再撳「加入」</li>
+    </ol>
+    <h3>Android（Chrome）</h3>
+    <ol>
+      <li>用 Chrome 開呢一頁</li>
+      <li>撳右上角「⋮」選單</li>
+      <li>揀「加入主畫面」或「安裝應用程式」</li>
+    </ol>
+    <p>加咗之後，每日開返主畫面個圖示，就會見到當日最新清單，唔使再搵連結。</p>
+  </div>
+</main>
+
+<footer>
+  清單每日香港時間朝早約 10:35 自動更新。<br>
+  領取之前記得睇清楚價錢係 $0 先好確認；香港拎唔到嘅會標明，唔好用 VPN 改地區。
+</footer>
+
+<nav class="tabs" id="tabs">
+  <button type="button" data-kind="all" class="active">全部<span class="n"></span></button>
+  <button type="button" data-kind="keep">🎁 永久領取<span class="n"></span></button>
+  <button type="button" data-kind="trial">⏳ 免費試玩<span class="n"></span></button>
+  <button type="button" data-kind="iap">🛒 內購限免<span class="n"></span></button>
+</nav>
+
+<script>
+"use strict";
+var KIND_SECTIONS = [
+  {kind:"keep",  title:"🎁 永久領取", note:"領取咗就永久屬於你，過咗限免期都仲用得。"},
+  {kind:"trial", title:"⏳ 免費試玩", note:"只係限時免費玩，完咗就冇得玩，唔會保留喺帳戶。"},
+  {kind:"iap",   title:"🛒 內購限免", note:"App 本身免費下載，入面嘅付費功能限時 $0 解鎖。"}
+];
+var HK_BADGE = {
+  yes:     {cls:"hk-yes",     text:"✅ 香港拎到"},
+  no:      {cls:"hk-no",      text:"⛔ 香港拎唔到"},
+  unknown: {cls:"hk-unknown", text:"❓ 香港地區未確認"}
+};
+var IAP_WARNING = "⚠️ 下載完唔夠，要開 app 入去撳埋 $0 購買，見到購買成功先算領取到；確認前睇清楚價錢係 HK$0。";
+
+var state = {items:[], kind:"all", platform:"all", query:""};
+var claimed = {};
+try { claimed = JSON.parse(localStorage.getItem("claimedDeals") || "{}"); } catch(e){ claimed = {}; }
+
+function esc(s){
+  return String(s == null ? "" : s)
+    .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+}
+function claimKey(item){ return item.platform + "|" + item.url; }
+
+function cardHtml(item){
+  var hk = HK_BADGE[item.hkStatus] || HK_BADGE.unknown;
+  var isClaimed = !!claimed[claimKey(item)];
+  var html = '<article class="card' + (isClaimed ? " claimed" : "") + '">';
+  if (item.imageUrl){
+    html += '<img class="icon' + (item.platform === "steam" ? " wide" : "") +
+      '" src="' + esc(item.imageUrl) + '" alt="" loading="lazy" ' +
+      'onerror="this.style.display=\'none\'">';
+  }
+  html += '<div class="body">';
+  html += "<h3>" + esc(item.title) + "</h3>";
+  if (item.subtitle) html += '<p class="subtitle">' + esc(item.subtitle) + "</p>";
+  html += '<div class="badges"><span class="badge ' + hk.cls + '">' + hk.text + "</span>" +
+    '<span class="badge platform">' + (item.platform === "steam" ? "Steam" : "App Store") +
+    "</span></div>";
+  if (item.hkNote) html += '<p class="hk-note">' + esc(item.hkNote) + "</p>";
+  if (item.originalPrice)
+    html += '<p class="meta">原價：<b>' + esc(item.originalPrice) + "</b> → 而家免費</p>";
+  if (item.deadlineHkt)
+    html += '<p class="meta">⏰ 截止（香港時間）：<b>' + esc(item.deadlineHkt) + "</b></p>";
+  if (item.baseGame)
+    html += '<p class="meta">🎮 需要本體遊戲：<b>' + esc(item.baseGame) + "</b></p>";
+  if (item.kind === "iap")
+    html += '<div class="iap-warning">' + IAP_WARNING + "</div>";
+  if (item.kind === "trial")
+    html += '<p class="meta">⏳ 試玩完就冇，唔會加入帳戶永久保留。</p>';
+
+  html += '<div class="actions">';
+  html += '<a class="btn-store" href="' + esc(item.url) + '" target="_blank" rel="noopener">' +
+    (item.platform === "steam" ? "去 Steam 睇" :
+      (item.kind === "iap" ? "去 App Store 下載" : "去 App Store 領取")) + "</a>";
+  if (item.promoCode){
+    html += '<button type="button" class="btn-code" data-copy="' + esc(item.promoCode) +
+      '">複製兌換碼 ' + esc(item.promoCode) + "</button>";
+  }
+  if (item.redeemUrl){
+    html += '<a class="btn-claim" href="' + esc(item.redeemUrl) +
+      '" target="_blank" rel="noopener">去兌換</a>';
+  }
+  html += '<button type="button" class="btn-claim" data-claim="' + esc(claimKey(item)) + '">' +
+    (isClaimed ? "✅ 已領取" :
+      (item.kind === "iap" ? "完成 $0 購買後標記" : "標記已領")) + "</button>";
+  html += "</div></div></article>";
+  return html;
+}
+
+function visibleItems(){
+  var q = state.query.trim().toLowerCase();
+  return state.items.filter(function(item){
+    if (state.kind !== "all" && item.kind !== state.kind) return false;
+    if (state.platform !== "all" && item.platform !== state.platform) return false;
+    if (q && (item.title + " " + (item.subtitle || "")).toLowerCase().indexOf(q) === -1)
+      return false;
+    return true;
+  });
+}
+
+function render(){
+  var items = visibleItems();
+  var list = document.getElementById("list");
+  if (!items.length){
+    list.innerHTML = '<div class="empty">呢個分類今日冇嘢，或者搜尋唔到。<br>試下轉其他分類睇下。</div>';
+    return;
+  }
+  var html = "";
+  KIND_SECTIONS.forEach(function(section){
+    var sectionItems = items.filter(function(i){ return i.kind === section.kind; });
+    if (!sectionItems.length) return;
+    html += "<section><h2>" + section.title + "（" + sectionItems.length + "）</h2>" +
+      '<p class="section-note">' + section.note + "</p>";
+    if (section.kind === "iap")
+      html += '<div class="iap-banner">' + IAP_WARNING + "</div>";
+    sectionItems.forEach(function(item){ html += cardHtml(item); });
+    html += "</section>";
+  });
+  list.innerHTML = html;
+}
+
+function renderHeader(data){
+  var d = new Date(data.date + "T00:00:00+08:00");
+  var weekdays = ["星期日","星期一","星期二","星期三","星期四","星期五","星期六"];
+  document.getElementById("dateLine").textContent =
+    data.date + "（" + weekdays[d.getDay()] + "）· App Store + Steam 限時免費";
+  var counts = {keep:0, trial:0, iap:0, hkYes:0};
+  data.items.forEach(function(i){
+    if (counts[i.kind] != null) counts[i.kind]++;
+    if (i.hkStatus === "yes") counts.hkYes++;
+  });
+  document.getElementById("counts").innerHTML =
+    "<span>共 " + data.items.length + " 項</span>" +
+    "<span>✅ 香港拎到 " + counts.hkYes + "</span>" +
+    "<span>🎁 永久 " + counts.keep + "</span>" +
+    "<span>⏳ 試玩 " + counts.trial + "</span>" +
+    "<span>🛒 內購 " + counts.iap + "</span>";
+  var tabCounts = {all:data.items.length, keep:counts.keep, trial:counts.trial, iap:counts.iap};
+  document.querySelectorAll("#tabs button").forEach(function(btn){
+    btn.querySelector(".n").textContent = tabCounts[btn.dataset.kind] + " 項";
+  });
+}
+
+document.getElementById("tabs").addEventListener("click", function(e){
+  var btn = e.target.closest("button[data-kind]");
+  if (!btn) return;
+  state.kind = btn.dataset.kind;
+  document.querySelectorAll("#tabs button").forEach(function(b){
+    b.classList.toggle("active", b === btn);
+  });
+  render();
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+document.getElementById("platforms").addEventListener("click", function(e){
+  var btn = e.target.closest("button[data-platform]");
+  if (!btn) return;
+  state.platform = btn.dataset.platform;
+  document.querySelectorAll("#platforms button").forEach(function(b){
+    b.classList.toggle("active", b === btn);
+  });
+  render();
+});
+document.getElementById("search").addEventListener("input", function(e){
+  state.query = e.target.value;
+  render();
+});
+document.getElementById("list").addEventListener("click", function(e){
+  var claimBtn = e.target.closest("button[data-claim]");
+  if (claimBtn){
+    var key = claimBtn.dataset.claim;
+    if (claimed[key]) delete claimed[key]; else claimed[key] = true;
+    try { localStorage.setItem("claimedDeals", JSON.stringify(claimed)); } catch(err){}
+    render();
+    return;
+  }
+  var copyBtn = e.target.closest("button[data-copy]");
+  if (copyBtn){
+    var code = copyBtn.dataset.copy;
+    var done = function(){
+      var old = copyBtn.textContent;
+      copyBtn.textContent = "✅ 已複製";
+      setTimeout(function(){ copyBtn.textContent = old; }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(code).then(done, done);
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = code; document.body.appendChild(ta);
+      ta.select(); try { document.execCommand("copy"); } catch(err){}
+      document.body.removeChild(ta); done();
+    }
+  }
+});
+
+fetch("deals.json?v=" + Date.now(), {cache:"no-store"})
+  .then(function(resp){
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    return resp.json();
+  })
+  .then(function(data){
+    state.items = data.items || [];
+    renderHeader(data);
+    render();
+  })
+  .catch(function(){
+    document.getElementById("dateLine").textContent = "清單載入唔到";
+    document.getElementById("list").innerHTML =
+      '<div class="error">😢 今日清單載入唔到，可能係網絡問題。<br>' +
+      "等一陣重新整理頁面再試下。</div>";
+  });
+</script>
+</body>
+</html>
