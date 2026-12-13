@@ -1,0 +1,33 @@
+name: 每日更新限時免費清單
+
+# 每日香港時間 10:35 自動跑（GitHub Actions 用 UTC：02:35 UTC = 10:35 HKT）
+# 亦可以喺 GitHub 網頁 Actions 分頁手動撳 Run workflow 即刻更新
+on:
+  schedule:
+    - cron: "35 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-deals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 下載項目檔案
+        uses: actions/checkout@v4
+
+      - name: 執行更新 script，生成新 deals.json
+        run: python3 scripts/update_deals.py
+
+      - name: 有變化先 commit 返上 GitHub
+        run: |
+          if git diff --quiet -- deals.json; then
+            echo "deals.json 冇變化，唔使 commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deals.json
+          git commit -m "每日更新限時免費清單 $(TZ=Asia/Hong_Kong date +%F)"
+          git push
