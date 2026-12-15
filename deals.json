@@ -1,17 +1,5 @@
 {
-  "date": "2026-12-15",
-  "updatedAt": "2026-12-15T01:58:09+08:00",
-  "items": [
-    {
-      "platform": "steam",
-      "kind": "trial",
-      "title": "Palworld / 幻獸帕魯",
-      "url": "https://store.steampowered.com/app/1623730/",
-      "hkStatus": "yes",
-      "hkNote": "香港 Steam 免費週末試玩，完咗就冇得玩，唔會保留",
-      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/485d79e6c9100c48048efa68a083787ef47c1120/header_tchinese.jpg?t=1796970183",
-      "subtitle": "動作 · 冒險 · 獨立製作",
-      "originalPrice": "HK$ 187.00"
-    }
-  ]
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T06:04:42+08:00",
+  "items": []
 }
