@@ -1,5 +1,386 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T06:04:42+08:00",
-  "items": []
+  "updatedAt": "2026-12-16T21:43:18+08:00",
+  "items": [
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Atomic Escape",
+      "url": "https://apps.apple.com/hk/app/atomic-escape/id1527208234",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/75/67/307567aa-7eff-cadf-9de4-308b716fbdc1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Block Tower Sort Puzzle Game",
+      "url": "https://apps.apple.com/hk/app/block-tower-sort-puzzle-game/id6757984000",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/40/db/5c40db07-ebbe-57ce-050c-a0cfb83debad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "DeskCover",
+      "url": "https://apps.apple.com/hk/app/deskcover/id1257711898",
+      "subtitle": "Productivity · Mac",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/40/eb/4140ebab-7ff5-9e85-df33-75edb3f3bb3a/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Logic: Toddler learning games",
+      "url": "https://apps.apple.com/hk/app/logic-toddler-learning-games/id427796548",
+      "subtitle": "Education · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/d8/4c/97d84ca9-9e98-e63f-1998-d837ceca5824/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Numeronomicon",
+      "url": "https://apps.apple.com/hk/app/numeronomicon/id6835151188",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/6f/f3/a76ff3cb-488a-b8a0-4b2e-6cf23f5f70e2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Peekaboo: toddler hide & seek",
+      "url": "https://apps.apple.com/hk/app/peekaboo-toddler-hide-seek/id723568072",
+      "subtitle": "Education · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/25/d6/de25d6b1-50e6-0286-f67a-b8e76cba1862/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Seed & Bloom: Garden Puzzles",
+      "url": "https://apps.apple.com/hk/app/seed-bloom-garden-puzzles/id6824600449",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/43/54/574354c2-f75c-29c7-e448-85080eb16096/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Tangrams: kids shape puzzles",
+      "url": "https://apps.apple.com/hk/app/tangrams-kids-shape-puzzles/id440216395",
+      "subtitle": "Education · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/73/0f/e9730ff8-f8ad-22bb-2f4e-ffeeebe8b9f3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "The Ghost Town Treasure",
+      "url": "https://apps.apple.com/hk/app/the-ghost-town-treasure/id1223101406",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/33/14/6d33140c-5972-c5e2-f04c-52461599d8d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "The Lost Fountain",
+      "url": "https://apps.apple.com/hk/app/the-lost-fountain/id960170004",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/f0/02/5df00269-0baf-aa16-4096-1157ae1edca1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "Trap The Dot Game",
+      "url": "https://apps.apple.com/hk/app/trap-the-dot-game/id6759835027",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/c3/16/87c31683-2233-ca9c-eaab-266243ae465f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "VinylCrate: Record Collection",
+      "url": "https://apps.apple.com/hk/app/vinylcrate-record-collection/id6754758604",
+      "subtitle": "Music · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/32/bd/4d32bd93-8e99-68f8-df1c-2affe40a6beb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "棧嶼 StackIsle",
+      "url": "https://apps.apple.com/hk/app/%E6%A3%A7%E5%B6%BC-stackisle/id6841037672",
+      "subtitle": "Productivity · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/ab/e9/b1abe933-76aa-ffd1-3a5b-c1bd0bfa1558/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "隨手拍-視頻防抖王",
+      "url": "https://apps.apple.com/hk/app/%E9%9A%A8%E6%89%8B%E6%8B%8D-%E8%A6%96%E9%A0%BB%E9%98%B2%E6%8A%96%E7%8E%8B/id6837640896",
+      "subtitle": "Photo & Video · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/73/4a/1a734a25-86eb-5edd-8dc5-bad32b34a5b8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Aloud — Text to Speech Reader",
+      "url": "https://apps.apple.com/hk/app/aloud-text-to-speech-reader/id6795773116",
+      "subtitle": "Productivity · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/cd/c0/1ecdc0c4-4c48-4ab4-5153-9f198856222e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Casus Belli - War Simulation",
+      "url": "https://apps.apple.com/hk/app/casus-belli-war-simulation/id1638103897",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/cf/e2/66cfe27a-0fa8-b521-17fe-0e1f8469bcaf/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "DozeLog - 打呼・鼾聲・夢話・睡眠錄音記錄",
+      "url": "https://apps.apple.com/hk/app/dozelog-%E6%89%93%E5%91%BC-%E9%BC%BE%E8%81%B2-%E5%A4%A2%E8%A9%B1-%E7%9D%A1%E7%9C%A0%E9%8C%84%E9%9F%B3%E8%A8%98%E9%8C%84/id6839809348",
+      "subtitle": "Health & Fitness · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/22/86/06228616-2c45-4485-b620-f78a767f2d80/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "FixSlip: Home Appliance Care",
+      "url": "https://apps.apple.com/hk/app/fixslip-home-appliance-care/id6844084375",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/cd/ca/f6cdca23-6cf4-e0ff-b8de-5590da9d4abd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Glosa: 電子書閱讀器・語音朗讀",
+      "url": "https://apps.apple.com/hk/app/glosa-%E9%9B%BB%E5%AD%90%E6%9B%B8%E9%96%B1%E8%AE%80%E5%99%A8-%E8%AA%9E%E9%9F%B3%E6%9C%97%E8%AE%80/id6818431226",
+      "subtitle": "Books · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/cd/90/b1cd9017-f92e-4f29-fb3f-7e0c088e74df/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Inverna: Sleep Sounds & Games",
+      "url": "https://apps.apple.com/hk/app/inverna-sleep-sounds-games/id6839721977",
+      "subtitle": "Health & Fitness · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/e8/57/59e85724-e559-f353-e95b-deb86aa23949/Inverna-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Jobsite Calc: Feet Inch Math",
+      "url": "https://apps.apple.com/hk/app/jobsite-calc-feet-inch-math/id6827232124",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/33/30/4733308f-c4f1-4dc5-af6a-986b83c91166/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Kounts Dose: Pill Reminder",
+      "url": "https://apps.apple.com/hk/app/kounts-dose-pill-reminder/id6790147064",
+      "subtitle": "Medical · iPhone, iPad, Mac",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/6d/e3/0d6de358-ba12-74c3-f87a-f48753869670/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "promoCode": "DOSEREDDIT",
+      "redeemUrl": "https://apps.apple.com/redeem?id=6790147064&code=DOSEREDDIT",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；用兌換碼解鎖，兌換前確認係免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Kounts Trip: Travel Countdown",
+      "url": "https://apps.apple.com/hk/app/kounts-trip-travel-countdown/id6791885975",
+      "subtitle": "Travel · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/69/18/7a6918af-e206-9762-dba9-33d0c223d0d3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "promoCode": "TRIPREDDIT",
+      "redeemUrl": "https://apps.apple.com/redeem?id=6791885975&code=TRIPREDDIT",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；用兌換碼解鎖，兌換前確認係免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Kounts: Event Countdown Widget",
+      "url": "https://apps.apple.com/hk/app/kounts-event-countdown-widget/id6745823863",
+      "subtitle": "Lifestyle · iPhone, iPad, Mac",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/9d/f9/219df987-e702-7b4b-ec76-c4741ca6762d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "promoCode": "KOUNTSREDDIT",
+      "redeemUrl": "https://apps.apple.com/redeem?id=6745823863&code=KOUNTSREDDIT",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；用兌換碼解鎖，兌換前確認係免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Pafta",
+      "url": "https://apps.apple.com/hk/app/pafta/id6831796808",
+      "subtitle": "Utilities · Mac",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/97/4b/19974bb6-1688-7035-2849-76e7fc9789c4/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "PotionPals: Water Sort",
+      "url": "https://apps.apple.com/hk/app/potionpals-water-sort/id6819261640",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/b2/70/50b27035-3579-4df2-ccc8-758c9ffcddea/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "PureUseless",
+      "url": "https://apps.apple.com/hk/app/pureuseless/id6846759182",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/29/a9/2629a95d-e973-f377-c369-4e26b07a9dd8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Red Gauntlet - Arcade Workout",
+      "url": "https://apps.apple.com/hk/app/red-gauntlet-arcade-workout/id6758527600",
+      "subtitle": "Games · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/b8/de/dab8dea3-ff5c-ae1f-7fb6-0b28cacb01ef/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Spedmtr: GPS Speed & Compass",
+      "url": "https://apps.apple.com/hk/app/spedmtr-gps-speed-compass/id6790636241",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/a4/93/afa4938d-1eaf-ce3c-4f4d-5af03d439d0e/spedmtr-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "SplitLedger: Separation Log",
+      "url": "https://apps.apple.com/hk/app/splitledger-separation-log/id6787018821",
+      "subtitle": "Productivity · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/03/4f/f9034fe5-2f01-1cb8-2ffc-1e057ab76934/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Store & Forget",
+      "url": "https://apps.apple.com/hk/app/store-forget/id6818020762",
+      "subtitle": "Productivity · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ac/02/c3ac029d-5c20-a849-4bd5-f6dc3927d8ec/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "promoCode": "WEBSOFTBYOK",
+      "redeemUrl": "https://apps.apple.com/redeem?id=6818020762&code=WEBSOFTBYOK",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；用兌換碼解鎖，兌換前確認係免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Termini - SSH Client",
+      "url": "https://apps.apple.com/hk/app/termini-ssh-client/id6817167359",
+      "subtitle": "Developer Tools · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/1b/a6/4e1ba62c-632c-ac5b-eede-fc1ab619208e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Three Routes：跑步路線 單車 健行",
+      "url": "https://apps.apple.com/hk/app/three-routes-%E8%B7%91%E6%AD%A5%E8%B7%AF%E7%B7%9A-%E5%96%AE%E8%BB%8A-%E5%81%A5%E8%A1%8C/id6823810305",
+      "subtitle": "Health & Fitness · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/2e/1b/612e1b3f-960d-8166-3563-b68455d9731d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Unfollowers Tracker: No Login",
+      "url": "https://apps.apple.com/hk/app/unfollowers-tracker-no-login/id6787521130",
+      "subtitle": "Social Networking · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/41/aa/2541aa99-aed0-54ce-39a4-61df41b677fe/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Vekla：任務喚醒鬧鐘",
+      "url": "https://apps.apple.com/hk/app/vekla-%E4%BB%BB%E5%8B%99%E5%96%9A%E9%86%92%E9%AC%A7%E9%90%98/id6841305057",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/4f/aa/f64faa5a-8df7-06ef-d573-caedbe887845/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "日語字典 日本語",
+      "url": "https://apps.apple.com/hk/app/%E6%97%A5%E8%AA%9E%E5%AD%97%E5%85%B8-%E6%97%A5%E6%9C%AC%E8%AA%9E/id6836851258",
+      "subtitle": "Education · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/07/72/b2077210-45a9-d00f-cdde-d3cae9e7bf45/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "輕輕 - 照片清理與相簿整理",
+      "url": "https://apps.apple.com/hk/app/%E8%BC%95%E8%BC%95-%E7%85%A7%E7%89%87%E6%B8%85%E7%90%86%E8%88%87%E7%9B%B8%E7%B0%BF%E6%95%B4%E7%90%86/id6801997805",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/2a/f3/052af3b3-af85-6203-cd0f-c33de4d4a43e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "promoCode": "REDDITFEATHER",
+      "redeemUrl": "https://apps.apple.com/redeem?id=6801997805&code=REDDITFEATHER",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；用兌換碼解鎖，兌換前確認係免費"
+    }
+  ]
 }
