@@ -1,158 +1,94 @@
 {
-  "date": "2026-12-30",
-  "updatedAt": "2026-12-30T17:49:49+08:00",
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T17:49:46+08:00",
   "items": [
     {
       "platform": "appstore",
       "kind": "keep",
-      "title": "Fold Journal",
-      "url": "https://apps.apple.com/hk/app/fold-journal/id6839810970",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/d8/11/22d8115b-1eaa-70ba-a3d2-63f92d9ccbf3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港 App Store 而家免費"
-    },
-    {
-      "platform": "appstore",
-      "kind": "keep",
-      "title": "SpaceEye: Satellite Wallpaper",
-      "url": "https://apps.apple.com/hk/app/spaceeye-satellite-wallpaper/id1539851747",
-      "subtitle": "Utilities · Mac",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/4f/56/6a4f5651-a9c1-bf81-7c9f-5c47698e0c4f/AppIcon-0-85-220-6-0-0-2x-0-0.png/512x512bb.png",
-      "hkStatus": "yes",
-      "hkNote": "香港 App Store 而家免費"
-    },
-    {
-      "platform": "appstore",
-      "kind": "keep",
-      "title": "實物尺",
-      "url": "https://apps.apple.com/hk/app/%E5%AF%A6%E7%89%A9%E5%B0%BA/id6503698542",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/20/c9/8a20c926-232a-cad2-957a-4a1f3a4c2861/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港 App Store 而家免費"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Daythread: ADHD Daily Planner",
-      "url": "https://apps.apple.com/hk/app/daythread-adhd-daily-planner/id6827317978",
-      "subtitle": "Productivity · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/ce/ae/2dceae1c-924e-de0a-f8ee-e0a74a1289b9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "evPDF：16合1 PDF工具箱",
-      "url": "https://apps.apple.com/hk/app/evpdf-16%E5%90%881-pdf%E5%B7%A5%E5%85%B7%E7%AE%B1/id6791544941",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/f9/c8/dcf9c81a-f1b5-5ed6-8d6b-6d5116cae9d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Lecto: 照片馬賽克拼圖",
-      "url": "https://apps.apple.com/hk/app/lecto-%E7%85%A7%E7%89%87%E9%A6%AC%E8%B3%BD%E5%85%8B%E6%8B%BC%E5%9C%96/id6760270162",
-      "subtitle": "Photo & Video · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/67/58/816758f2-7c84-7ca8-7683-25ca991c416d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "promoCode": "LECTO",
-      "redeemUrl": "https://apps.apple.com/redeem?id=6760270162&code=LECTO",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；用兌換碼解鎖，兌換前確認係免費"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Mahjong Haven: 麻將消消樂",
-      "url": "https://apps.apple.com/hk/app/mahjong-haven-%E9%BA%BB%E5%B0%87%E6%B6%88%E6%B6%88%E6%A8%82/id6780047103",
-      "subtitle": "Games · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/1c/91/901c915d-f768-8007-fa81-dfacd2263bcd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "RenewPal: Subscription Tracker",
-      "url": "https://apps.apple.com/hk/app/renewpal-subscription-tracker/id6799553679",
-      "subtitle": "Finance · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/14/a4/ec14a4db-c661-ea86-619c-17f2acbb2fab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "promoCode": "RENEWPALWINTER2026",
-      "redeemUrl": "https://apps.apple.com/redeem?id=6799553679&code=RENEWPALWINTER2026",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；用兌換碼解鎖，兌換前確認係免費"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Scale Ruler - Pocket Ruler",
-      "url": "https://apps.apple.com/hk/app/scale-ruler-pocket-ruler/id6802178983",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/65/85/48658599-abcc-1d10-e17c-631ed9ff8beb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Slashtype: 複製貼上鍵盤・常用語",
-      "url": "https://apps.apple.com/hk/app/slashtype-%E8%A4%87%E8%A3%BD%E8%B2%BC%E4%B8%8A%E9%8D%B5%E7%9B%A4-%E5%B8%B8%E7%94%A8%E8%AA%9E/id6850892977",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/00/d0/8200d057-0fe9-a624-3530-4d1c8013066e/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "Transcriber NX: Speech to Text",
-      "url": "https://apps.apple.com/hk/app/transcriber-nx-speech-to-text/id6849112655",
-      "subtitle": "Productivity · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/3f/28/633f281d-2bfd-4019-089a-85314c364e0d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "偶墨",
-      "url": "https://apps.apple.com/hk/app/%E5%81%B6%E5%A2%A8/id6847580416",
-      "subtitle": "Productivity · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/cb/2a/21cb2ae5-138b-3241-3148-dd9c6343bdd1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "檔案：文件與資料夾管理",
-      "url": "https://apps.apple.com/hk/app/%E6%AA%94%E6%A1%88-%E6%96%87%E4%BB%B6%E8%88%87%E8%B3%87%E6%96%99%E5%A4%BE%E7%AE%A1%E7%90%86/id1559880998",
-      "subtitle": "Utilities · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/5f/47/245f477c-cac8-5842-8971-16927850d89d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "腦英雄 - 腦力訓練遊戲",
-      "url": "https://apps.apple.com/hk/app/%E8%85%A6%E8%8B%B1%E9%9B%84-%E8%85%A6%E5%8A%9B%E8%A8%93%E7%B7%B4%E9%81%8A%E6%88%B2/id6779550221",
-      "subtitle": "Education · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/f2/4e/ccf24e8f-957c-7e88-2752-f3529992a48c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "hkStatus": "yes",
-      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
-    },
-    {
-      "platform": "appstore",
-      "kind": "iap",
-      "title": "遠羊：聽歌就能環遊世界",
-      "url": "https://apps.apple.com/hk/app/%E9%81%A0%E7%BE%8A-%E8%81%BD%E6%AD%8C%E5%B0%B1%E8%83%BD%E7%92%B0%E9%81%8A%E4%B8%96%E7%95%8C/id6845830026",
+      "title": "big O'Clock",
+      "url": "https://apps.apple.com/hk/app/big-oclock/id1524090504",
       "subtitle": "Lifestyle · iPhone, iPad",
-      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/05/a4/0205a479-f128-dd99-74a1-58db032f55ab/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/27/43/0127433f-f5cd-77f3-d19a-f972da56d969/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "KoeCode",
+      "url": "https://apps.apple.com/hk/app/koecode/id6758522991",
+      "subtitle": "Developer Tools · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/3f/68/d03f6838-6bfb-69b7-3eb8-e4e72dd9c7cb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "keep",
+      "title": "隨手拍-視頻防抖王",
+      "url": "https://apps.apple.com/hk/app/%E9%9A%A8%E6%89%8B%E6%8B%8D-%E8%A6%96%E9%A0%BB%E9%98%B2%E6%8A%96%E7%8E%8B/id6837640896",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/00/23/0b002339-34d9-1106-d8c3-7c25c4306563/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "subtitle": "Photo & Video",
+      "hkStatus": "yes",
+      "hkNote": "香港 App Store 而家免費"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "AirJump - 跳繩計數器",
+      "url": "https://apps.apple.com/hk/app/airjump-%E8%B7%B3%E7%B9%A9%E8%A8%88%E6%95%B8%E5%99%A8/id6708239674",
+      "subtitle": "Health & Fitness · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/f2/33/bef233eb-323c-9fe9-1226-96efaebafaeb/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "Blood Pressure: 血壓紀錄助手",
+      "url": "https://apps.apple.com/hk/app/blood-pressure-%E8%A1%80%E5%A3%93%E7%B4%80%E9%8C%84%E5%8A%A9%E6%89%8B/id6841752584",
+      "subtitle": "Health & Fitness · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/58/67/c0586784-625b-fc67-9c5d-c271a3124b42/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "倒計時+：生日 紀念日 提醒 日期計算機",
+      "url": "https://apps.apple.com/hk/app/%E5%80%92%E8%A8%88%E6%99%82-%E7%94%9F%E6%97%A5-%E7%B4%80%E5%BF%B5%E6%97%A5-%E6%8F%90%E9%86%92-%E6%97%A5%E6%9C%9F%E8%A8%88%E7%AE%97%E6%A9%9F/id6770602417",
+      "subtitle": "Utilities · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/c0/46/90c0460a-7546-b5cd-d230-5048a3ee0e7e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "慢一格 BestStill：影片變攝影雜誌",
+      "url": "https://apps.apple.com/hk/app/%E6%85%A2%E4%B8%80%E6%A0%BC-beststill-%E5%BD%B1%E7%89%87%E8%AE%8A%E6%94%9D%E5%BD%B1%E9%9B%9C%E8%AA%8C/id6836824535",
+      "subtitle": "Photo & Video · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/c2/da/19c2da99-f65b-21f3-a6de-50ed5724e4aa/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "晨鐘暮錄 - 懂調休的日程鬧鐘管家",
+      "url": "https://apps.apple.com/hk/app/%E6%99%A8%E9%90%98%E6%9A%AE%E9%8C%84-%E6%87%82%E8%AA%BF%E4%BC%91%E7%9A%84%E6%97%A5%E7%A8%8B%E9%AC%A7%E9%90%98%E7%AE%A1%E5%AE%B6/id6763964341",
+      "subtitle": "Lifestyle · iPhone, iPad, Mac",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/e9/59/48e959d0-6fc5-e69b-f16e-bfce6e7f819c/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
+      "hkStatus": "yes",
+      "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
+    },
+    {
+      "platform": "appstore",
+      "kind": "iap",
+      "title": "熱量計算",
+      "url": "https://apps.apple.com/hk/app/%E7%86%B1%E9%87%8F%E8%A8%88%E7%AE%97/id6444205276",
+      "subtitle": "Health & Fitness · iPhone, iPad",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/08/65/74086583-372e-c92a-3164-5b024178691b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
       "hkStatus": "yes",
       "hkNote": "香港有上架；入 app 確認 $0 先好撳購買"
     }
