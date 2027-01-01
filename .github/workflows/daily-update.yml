@@ -1,10 +1,12 @@
 name: 每日更新限時免費清單
 
-# 每日香港時間 10:35 自動跑（GitHub Actions 用 UTC：02:35 UTC = 10:35 HKT）
+# 每日香港時間 10:35 同 14:35 自動跑（GitHub Actions 用 UTC）
+# 朝早 GroveTab 今日嗰頁未出時 script 會用尋日嗰頁，下晝再跑一次攞最新
 # 亦可以喺 GitHub 網頁 Actions 分頁手動撳 Run workflow 即刻更新
 on:
   schedule:
     - cron: "35 2 * * *"
+    - cron: "35 6 * * *"
   workflow_dispatch:
 
 permissions:
