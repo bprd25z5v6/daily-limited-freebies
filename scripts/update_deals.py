@@ -24,7 +24,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -145,7 +145,16 @@ def itunes_lookup_hk(app_ids):
 
 
 def appstore_items(date_str):
-    page = fetch(f"https://grovetab.com/deals/{date_str}").decode("utf-8", errors="replace")
+    # GroveTab 用美國日期，香港朝早今日嗰頁通常未出（404）。
+    # 咁就用返尋日嗰頁，唔好成個 App Store 清單消失淨返 Steam。
+    try:
+        page = fetch(f"https://grovetab.com/deals/{date_str}").decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as err:
+        if err.code != 404:
+            raise
+        prev = (datetime.strptime(date_str, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+        print(f"Grovetab {date_str} 未出，用 {prev} 嗰頁", file=sys.stderr)
+        page = fetch(f"https://grovetab.com/deals/{prev}").decode("utf-8", errors="replace")
     deals = parse_grovetab(page)
     if not deals:
         raise RuntimeError("Grovetab 頁面解析唔到任何 deal card")
@@ -336,6 +345,15 @@ def main():
     except Exception as err:  # noqa: BLE001
         failures.append(f"App Store 來源失敗：{err}")
         print(failures[-1], file=sys.stderr)
+        # 保險：來源失敗時保留舊清單嘅 App Store 項，唔好將網站縮到得返 Steam
+        try:
+            old = json.loads(Path(args.output).read_text(encoding="utf-8"))
+            kept = [i for i in old.get("items", []) if i.get("platform") == "appstore"]
+            if kept:
+                print(f"保留舊清單 App Store {len(kept)} 項", file=sys.stderr)
+                items.extend(kept)
+        except Exception:  # noqa: BLE001
+            pass
 
     try:
         steam = steam_items()
